@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="FoodDelivery.Domain.Entities.MenuItem">
+    <Position X="9.5" Y="3" Width="1.5" />
+    <InheritanceLine Type="AuctionTrading.Domain.Entities.Base.Entity&lt;TId&gt;" ManuallyRouted="true">
+      <Path>
+        <Point X="8.75" Y="2.312" />
+        <Point X="8.75" Y="2.875" />
+        <Point X="10.25" Y="2.875" />
+        <Point X="10.25" Y="3" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAgAQAAAAAAAAQAAAAAAAAAAQAEAAAAAAA=</HashCode>
+      <FileName>Entities\MenuItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FoodDelivery.Domain.Entities.Order">
+    <Position X="7.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAEAAAQCAAAACAAAAiAgBAAAAAEAAAEAAAAAAA=</HashCode>
+      <FileName>Entities\Order.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FoodDelivery.Domain.Entities.OrderItem">
+    <Position X="5.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAQAAAAAAEAAAAAQAAQAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Entities\OrderItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FoodDelivery.Domain.Entities.Restaurant">
+    <Position X="3.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAABAAAAEAQAQAAACAAAACAAEAAAAAAAA=</HashCode>
+      <FileName>Entities\Restaurant.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FoodDelivery.Domain.Entities.User">
+    <Position X="11.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAQAYAAAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\User.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AuctionTrading.Domain.Entities.Base.Entity&lt;TId&gt;" Collapsed="true">
+    <Position X="8" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Base\Entity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
